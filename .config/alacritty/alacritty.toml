@@ -8,8 +8,8 @@ import = [
 ]
 
 [font]
-size = 16
-# size = 22
+# size = 16
+size = 22
 
 [font.normal]
 family = "MesloLGL Nerd Font Mono"

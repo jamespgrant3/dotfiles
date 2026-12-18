@@ -1,10 +1,12 @@
-# source $HOME/r/dotfiles/.credentials
+source $HOME/r/dotfiles/.credentials
 
 export PATH="$PATH:$HOME/apps"
 export PATH="$PATH:$HOME/apps/colima"
 export PATH="$PATH:$HOME/apps/docker"
 export PATH="$PATH:$HOME/apps/lazygit"
 export PATH="$PATH:/usr/local/bin"
+
+export HOMEBREW_NO_REQUIRE_TAP_TRUST=1
 
 export AWS_DEFAULT_REGION=us-east-1
 export AWS_DEFAULT_OUTPUT=json
